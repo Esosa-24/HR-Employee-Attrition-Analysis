@@ -28,3 +28,11 @@ Recommendations will be based on the insights obtained from the analysis.
 
 ## Project File
 The Power BI project file (`.pbix`) is available in this repository.
+
+## Dashboard Preview
+
+### Main Dashboard
+![Dashboard](Screenshots/Dashboard.png)
+
+### Analysis
+![Analysis](Screenshots/Analysis.png)
